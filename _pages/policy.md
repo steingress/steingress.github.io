@@ -4,6 +4,12 @@ title: Policy Papers
 author_profile: true
 ---
 
+**[​​Canada’s shifting position in global maritime trade​ (2026)](https://www.bankofcanada.ca/2026/05/sparks-at-bank-article-2026-12/)** - joint with Geoffrey Dunbar, Patrick McKelvey, Tessa Peer, and Ben Tomlin  
+Bank of Canada Sparks at Bank article, May 2026   
+
+**[Potential output in Canada: 2026 assessment (2026)](https://www.bankofcanada.ca/2026/05/staff-analytical-paper-2026-19/)** - joint with Alex Chernoff, Christopher Hajzler, Stéphanie Houle, Gabriella Ruggero, Olena Senyuta, Karanbir Sohal, and Temel Taskin  
+Bank of Canada Staff Analytical Paper, Nr. 2026-19  
+
 **[Product Sophistication and the Slowdown in Chinese Export Growth (2017)](http://www.bankofcanada.ca/wp-content/uploads/2017/11/sdp2017-15.pdf)** - joint with  [Mark Kruger](https://www.bankofcanada.ca/profile/mark-kruger/) and [Sri Thanabalasingam](https://www.bankofcanada.ca/profile/sri-thanabalasingam/)  
 Bank of Canada Discussion Paper, Nr. 2017-15  
 
